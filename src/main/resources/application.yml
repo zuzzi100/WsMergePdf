@@ -1,0 +1,45 @@
+# ==============================================================
+# = Anagrafe Web Service - Versione Base
+# ==============================================================
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: WsFirmaRemota
+
+# ==============================================================
+# = DBMS PostgreSQL Parameters
+# ==============================================================
+  datasource:
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+#    url: jdbc:sqlserver://10.61.101.222:1433;databasename=WEBSAP
+#    username: sa
+#    password: LHEo4hq4vXE3bf4lE0oC
+    url: jdbc:sqlserver://95.110.134.54;database=SIRACUSA
+    username: sa
+    password: Gianpaolo1994!
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServer2012Dialect  
+        jdbc:
+          lob:
+            non_contextual_creation: true
+    show-sql: true
+
+
+
+# ==============================================================
+# = Livello Log di Sicurezza
+# ==============================================================  
+logging:
+  level:
+    org.springframework.security: DEBUG
+ 
+
+  
+
